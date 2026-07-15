@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodExpress - Premium Online Food Ordering & Delivery</title>
+  <meta name="description" content="Order fresh, delicious food online from your favorite restaurants and get hot meals delivered to your doorstep in minutes.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <script src="assets/js/theme.js"></script>
+</head>
+<body>
+
+  <!-- Header Navbar -->
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <i class="fas fa-rocket"></i> Food<span>Express</span>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="offers.html">Offers</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Search bar trigger (for wider screens) -->
+        <div class="search-container" style="position: relative; display: none;">
+          <input type="text" class="search-input" placeholder="Search foods...">
+          <div class="search-suggestions glass-card"></div>
+        </div>
+
+        <button class="theme-toggle-btn btn-icon" title="Toggle Dark/Light Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+
+        <a href="wishlist.html" class="btn-icon nav-badge-btn" title="My Wishlist">
+          <i class="far fa-heart"></i>
+          <span class="badge wishlist-count-badge">0</span>
+        </a>
+
+        <a href="cart.html" class="btn-icon nav-badge-btn" title="My Basket">
+          <i class="fas fa-shopping-basket"></i>
+          <span class="badge cart-count-badge">0</span>
+        </a>
+
+        <a href="login.html" class="btn btn-secondary" style="padding: 8px 20px; font-size: 14px; border-radius: 20px;" id="nav-profile-btn">
+          <i class="far fa-user"></i> Login
+        </a>
+
+        <button class="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Large Hero Section -->
+  <section class="page-banner hero-section" style="padding: 180px 0 100px 0; text-align: left; background: linear-gradient(135deg, rgba(var(--primary-rgb), 0.08), rgba(var(--primary-rgb), 0.02));">
+    <div class="container" style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: center;" class="hero-grid-stacked">
+      <div class="hero-content reveal active">
+        <span style="background: var(--primary-light); color: var(--primary); font-weight: 700; font-size: 13px; padding: 6px 14px; border-radius: 20px; text-transform: uppercase; letter-spacing: 1px; display: inline-block; margin-bottom: 16px;">
+          <i class="fas fa-bolt"></i> Super Fast Delivery
+        </span>
+        <h1 style="font-size: 54px; font-weight: 800; line-height: 1.2; margin-bottom: 20px;">
+          Satisfy Your <br>Hunger In <span style="color: var(--primary)">Just A Click</span>
+        </h1>
+        <p style="font-size: 18px; color: var(--text-muted); margin-bottom: 36px; max-width: 500px;">
+          Choose from over 10,000+ recipes, local cuisines, and premium restaurants. Get it piping hot at your door.
+        </p>
+
+        <!-- Dynamic Search Form -->
+        <div class="search-container" style="position: relative; max-width: 500px; margin-bottom: 24px;">
+          <form class="search-form" style="display: flex; gap: 10px;">
+            <div style="position: relative; flex: 1;">
+              <input type="text" class="search-input form-control" style="padding: 16px 24px 16px 50px; border-radius: 30px; font-size: 16px; width: 100%; border: 1px solid var(--border-color); box-shadow: var(--shadow-sm);" placeholder="Search for dishes, restaurants or cuisines...">
+              <i class="fas fa-search" style="position: absolute; left: 20px; top: 50%; transform: translateY(-50%); color: var(--text-muted); font-size: 18px;"></i>
+            </div>
+            <button type="submit" class="btn btn-primary" style="padding: 14px 28px; border-radius: 30px; font-size: 15px;">Search</button>
+          </form>
+          <div class="search-suggestions glass-card" style="width: 100%; margin-top: 10px;"></div>
+        </div>
+
+        <div style="display: flex; gap: 24px; flex-wrap: wrap;">
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <i class="fas fa-truck" style="color: var(--primary); font-size: 18px;"></i>
+            <span style="font-weight: 600; font-size: 14px;">Free Delivery above ₹400</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <i class="fas fa-shield-halved" style="color: var(--primary); font-size: 18px;"></i>
+            <span style="font-weight: 600; font-size: 14px;">100% Hygienic Food</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image floating-element" style="position: relative; display: flex; justify-content: center;">
+        <div style="width: 100%; max-width: 450px; height: 450px; border-radius: 50%; overflow: hidden; border: 8px solid var(--surface-color); box-shadow: var(--shadow-lg);">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&auto=format&fit=crop&q=80" alt="Tasty Food Dish" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Categories Grid -->
+  <section class="section-padding" style="background: var(--bg-color);">
+    <div class="container">
+      <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 40px; flex-wrap: wrap; gap: 16px;">
+        <div>
+          <h2 style="font-size: 32px; font-weight: 800;" class="section-title">Popular Categories</h2>
+          <p style="color: var(--text-muted);">Browse your favorite meals by food categories</p>
+        </div>
+        <a href="menu.html" class="btn btn-secondary" style="border-radius: 20px; padding: 8px 20px; font-size: 13px;">View All</a>
+      </div>
+
+      <div class="categories-slider">
+        <!-- Categories pills are dynamically driven, but we statically draw them for search capabilities on redirect -->
+        <a href="menu.html?category=Pizza" class="category-card">
+          <div class="icon-wrapper"><i class="fas fa-pizza-slice"></i></div>
+          <p>Pizza</p>
+        </a>
+        <a href="menu.html?category=Burger" class="category-card">
+          <div class="icon-wrapper"><i class="fas fa-hamburger"></i></div>
+          <p>Burger</p>
+        </a>
+        <a href="menu.html?category=Biryani" class="category-card">
+          <div class="icon-wrapper"><i class="fas fa-drumstick-bite"></i></div>
+          <p>Biryani</p>
+        </a>
+        <a href="menu.html?category=Chinese" class="category-card">
+          <div class="icon-wrapper"><i class="fas fa-bowl-rice"></i></div>
+          <p>Chinese</p>
+        </a>
+        <a href="menu.html?category=South Indian" class="category-card">
+          <div class="icon-wrapper"><i class="fas fa-blender"></i></div>
+          <p>South Indian</p>
+        </a>
+        <a href="menu.html?category=North Indian" class="category-card">
+          <div class="icon-wrapper"><i class="fas fa-mortar-pestle"></i></div>
+          <p>North Indian</p>
+        </a>
+        <a href="menu.html?category=Italian" class="category-card">
+          <div class="icon-wrapper"><i class="fas fa-plate-wheat"></i></div>
+          <p>Italian</p>
+        </a>
+        <a href="menu.html?category=Desserts" class="category-card">
+          <div class="icon-wrapper"><i class="fas fa-cookie-bite"></i></div>
+          <p>Desserts</p>
+        </a>
+        <a href="menu.html?category=Ice Cream" class="category-card">
+          <div class="icon-wrapper"><i class="fas fa-ice-cream"></i></div>
+          <p>Ice Cream</p>
+        </a>
+        <a href="menu.html?category=Healthy Food" class="category-card">
+          <div class="icon-wrapper"><i class="fas fa-leaf"></i></div>
+          <p>Healthy</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Today's Offers Banner -->
+  <section class="section-padding" style="background: var(--surface-color); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px;" class="cart-page-grid">
+        <div class="glass-card" style="padding: 40px; background: linear-gradient(135deg, #ff5e3a, #ff7a5c); color: white; display: flex; flex-direction: column; justify-content: space-between; border: none;">
+          <div>
+            <span style="background: rgba(255,255,255,0.2); padding: 4px 12px; border-radius: 20px; font-weight: 700; font-size: 12px;">FIRST ORDER ONLY</span>
+            <h3 style="font-size: 32px; font-weight: 800; margin-top: 16px; line-height: 1.2;">Get 50% discount on <br>your first order</h3>
+            <p style="margin-top: 12px; opacity: 0.9; font-size: 15px;">Use coupon WELCOME50 on checkout drawer. Valid on orders above ₹200.</p>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 40px;">
+            <span style="font-family: monospace; font-size: 20px; font-weight: 800; border: 2px dashed rgba(255,255,255,0.5); padding: 8px 16px; border-radius: 8px;">WELCOME50</span>
+            <a href="menu.html" class="btn" style="background: white; color: var(--primary); padding: 10px 24px; font-size: 14px;">Order Now</a>
+          </div>
+        </div>
+
+        <div class="glass-card" style="padding: 40px; background: linear-gradient(135deg, #10b981, #34d399); color: white; display: flex; flex-direction: column; justify-content: space-between; border: none;">
+          <div>
+            <span style="background: rgba(255,255,255,0.2); padding: 4px 12px; border-radius: 20px; font-weight: 700; font-size: 12px;">FESTIVAL OFFER</span>
+            <h3 style="font-size: 32px; font-weight: 800; margin-top: 16px; line-height: 1.2;">Enjoy free deliveries <br>across the city</h3>
+            <p style="margin-top: 12px; opacity: 0.9; font-size: 15px;">Apply code FREEFEST and wave off delivery charges completely.</p>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 40px;">
+            <span style="font-family: monospace; font-size: 20px; font-weight: 800; border: 2px dashed rgba(255,255,255,0.5); padding: 8px 16px; border-radius: 8px;">FREEFEST</span>
+            <a href="menu.html" class="btn" style="background: white; color: var(--secondary); padding: 10px 24px; font-size: 14px;">Order Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured / Trending Foods Grid -->
+  <section class="section-padding">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 50px;">
+        <h2 style="font-size: 36px; font-weight: 800;" class="section-title">Trending Dishes</h2>
+        <p style="color: var(--text-muted); max-width: 500px; margin: 8px auto 0 auto;">These dishes are currently taking the city by storm. Try one today!</p>
+      </div>
+
+      <div class="food-grid" id="homepage-trending-grid">
+        <!-- We will populate this dynamically with 4 top rated foods from menu.js on load -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics Counters Section -->
+  <section class="section-padding" style="background: linear-gradient(135deg, rgba(var(--primary-rgb), 0.04), rgba(var(--primary-rgb), 0.08)); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+    <div class="container" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; text-align: center;" id="stats-counter-row" class="footer-grid">
+      <div class="reveal">
+        <div style="font-size: 40px; font-weight: 800; color: var(--primary);" data-target="15000">0</div>
+        <p style="font-weight: 600; color: var(--text-muted); margin-top: 8px;">Daily Deliveries</p>
+      </div>
+      <div class="reveal">
+        <div style="font-size: 40px; font-weight: 800; color: var(--primary);" data-target="500">0</div>
+        <p style="font-weight: 600; color: var(--text-muted); margin-top: 8px;">Partner Restaurants</p>
+      </div>
+      <div class="reveal">
+        <div style="font-size: 40px; font-weight: 800; color: var(--primary);" data-target="120000">0</div>
+        <p style="font-weight: 600; color: var(--text-muted); margin-top: 8px;">Happy Customers</p>
+      </div>
+      <div class="reveal">
+        <div style="font-size: 40px; font-weight: 800; color: var(--primary);" data-target="25">0</div>
+        <p style="font-weight: 600; color: var(--text-muted); margin-top: 8px;">City Areas Covered</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews Slider Section -->
+  <section class="section-padding">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 50px;">
+        <h2 style="font-size: 36px; font-weight: 800;" class="section-title">What Our Foodies Say</h2>
+        <p style="color: var(--text-muted);">Real testimonials from customers who order daily</p>
+      </div>
+
+      <!-- Touch slider -->
+      <div class="foodexpress-slider reviews-slider" style="overflow: hidden; position: relative;">
+        <div class="slider-track" style="display: flex;">
+          <!-- Slide 1 -->
+          <div class="slider-slide" style="padding: 16px;">
+            <div class="glass-card" style="padding: 30px; height: 100%;">
+              <div style="color: var(--star); margin-bottom: 16px;">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p style="font-style: italic; color: var(--text-muted); margin-bottom: 24px;">"The delivery is unbelievably fast! The pizza was steaming hot when it arrived. FoodExpress is definitely my go-to choice now."</p>
+              <div style="display: flex; align-items: center; gap: 12px;">
+                <div style="width: 50px; height: 50px; border-radius: 50%; overflow: hidden; background: #e2e8f0; flex-shrink: 0;">
+                  <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop&q=80" alt="Customer avatar" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div>
+                  <h4 style="font-weight: 700;">Sarah Jenkins</h4>
+                  <p style="font-size: 12px; color: var(--text-muted);">Bangalore Food Blogger</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="slider-slide" style="padding: 16px;">
+            <div class="glass-card" style="padding: 30px; height: 100%;">
+              <div style="color: var(--star); margin-bottom: 16px;">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              </div>
+              <p style="font-style: italic; color: var(--text-muted); margin-bottom: 24px;">"Awesome UI, so clean and easy to navigate. Adding coupons actually works instantly and the savings are real. 5 stars!"</p>
+              <div style="display: flex; align-items: center; gap: 12px;">
+                <div style="width: 50px; height: 50px; border-radius: 50%; overflow: hidden; background: #e2e8f0; flex-shrink: 0;">
+                  <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80" alt="Customer avatar" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div>
+                  <h4 style="font-weight: 700;">Rohit Sharma</h4>
+                  <p style="font-size: 12px; color: var(--text-muted);">IT Professional</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="slider-slide" style="padding: 16px;">
+            <div class="glass-card" style="padding: 30px; height: 100%;">
+              <div style="color: var(--star); margin-bottom: 16px;">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p style="font-style: italic; color: var(--text-muted); margin-bottom: 24px;">"Healthy choices options are delicious! The Quinoa Salad bowl tastes superb. Thank you FoodExpress for making diet tasty."</p>
+              <div style="display: flex; align-items: center; gap: 12px;">
+                <div style="width: 50px; height: 50px; border-radius: 50%; overflow: hidden; background: #e2e8f0; flex-shrink: 0;">
+                  <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&auto=format&fit=crop&q=80" alt="Customer avatar" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div>
+                  <h4 style="font-weight: 700;">Sneha Sen</h4>
+                  <p style="font-size: 12px; color: var(--text-muted);">Fitness Trainer</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="slider-dots" style="display: flex; justify-content: center; gap: 8px; margin-top: 30px;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download App Section -->
+  <section class="section-padding" style="background: linear-gradient(135deg, rgba(var(--primary-rgb), 0.05), rgba(var(--primary-rgb), 0.01)); border-top: 1px solid var(--border-color);">
+    <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center;" class="cart-page-grid">
+      <div class="reveal">
+        <h2 style="font-size: 36px; font-weight: 800; line-height: 1.3; margin-bottom: 16px;">Pocket Food Delivery: <br>Get Our App Now</h2>
+        <p style="color: var(--text-muted); margin-bottom: 30px;">Order tracking, customized recommendations, instant delivery discounts and order history lists are all available in our fast responsive app.</p>
+        <div style="display: flex; gap: 16px;" class="footer-legal-links">
+          <a href="#" style="background: #000; color: white; display: inline-flex; align-items: center; gap: 10px; padding: 12px 24px; border-radius: 12px; text-decoration: none; font-weight: 600;">
+            <i class="fab fa-apple" style="font-size: 24px;"></i> App Store
+          </a>
+          <a href="#" style="background: #000; color: white; display: inline-flex; align-items: center; gap: 10px; padding: 12px 24px; border-radius: 12px; text-decoration: none; font-weight: 600;">
+            <i class="fab fa-google-play" style="font-size: 24px;"></i> Google Play
+          </a>
+        </div>
+      </div>
+      <div style="display: flex; justify-content: center;">
+        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=500&auto=format&fit=crop&q=80" alt="Mobile App Mockup" style="max-width: 320px; width: 100%; border-radius: 24px; box-shadow: var(--shadow-lg);">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="margin-bottom: 20px;">
+            <i class="fas fa-rocket"></i> Food<span>Express</span>
+          </a>
+          <p>Delivering hot and delicious meals straight from the chef's pan to your kitchen table. Clean. Hygienic. Incredibly fast.</p>
+          <div class="social-links">
+            <a href="#" class="btn-icon" style="width: 38px; height: 38px;"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="btn-icon" style="width: 38px; height: 38px;"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="btn-icon" style="width: 38px; height: 38px;"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="btn-icon" style="width: 38px; height: 38px;"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="menu.html">Explore Menu</a></li>
+            <li><a href="offers.html">Food Offers</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="faq.html">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Legal</h3>
+          <ul>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="faq.html">Refund Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Subscribe Newsletter</h3>
+          <p>Get promo codes, seasonal discounts, and food reviews directly in your inbox.</p>
+          <form class="footer-newsletter" onsubmit="event.preventDefault(); window.FoodExpress.showToast('Subscribed to Newsletter!'); this.reset();">
+            <input type="email" placeholder="Your Email Address" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 FoodExpress. All rights reserved. Made for pairing demo.</p>
+        <div class="footer-legal-links">
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="faq.html">Help Support</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick View Modal placeholder (dynamically instantiated, but we keep it here for structure) -->
+  <div id="quick-view-modal" class="modal-overlay">
+    <div class="modal-container" style="max-width: 800px;">
+      <button class="modal-close-btn"><i class="fas fa-times"></i></button>
+      <div id="quick-view-modal-content"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/slider.js"></script>
+  <script src="assets/js/menu.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/wishlist.js"></script>
+  <script src="assets/js/search.js"></script>
+
+  <script>
+    // Stats counter animation logic
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Render Trending Dishes dynamically on load
+      const homeGrid = document.getElementById('homepage-trending-grid');
+      if (homeGrid && window.FoodExpressMenu && Array.isArray(window.FoodExpressMenu.items)) {
+        // Grab 4 items with rating > 4.6
+        const trending = window.FoodExpressMenu.items.filter(i => i.rating >= 4.6).slice(0, 4);
+        homeGrid.innerHTML = trending.map(item => {
+          const dPrice = item.price * (1 - item.discount / 100);
+          const wishlist = FoodExpress.getState('WISHLIST') || [];
+          const isWishlisted = wishlist.some(i => i.id === item.id);
+          return `
+            <div class="food-card glass-card reveal active" data-id="${item.id}">
+              ${item.discount > 0 ? `<div class="food-badge badge-discount">-${item.discount}%</div>` : ''}
+              <button class="food-wishlist-btn ${isWishlisted ? 'active' : ''}" onclick="event.stopPropagation(); FoodExpressMenu.toggleWishlist(${item.id}, this)">
+                <i class="${isWishlisted ? 'fas' : 'far'} fa-heart"></i>
+              </button>
+              <div class="food-image-container" onclick="FoodExpressMenu.openQuickView(${item.id})">
+                <img src="${item.image}" alt="${item.title}" loading="lazy">
+              </div>
+              <div class="food-info">
+                <div class="food-restaurant">${item.restaurant}</div>
+                <div class="food-title-row">
+                  <h3 class="food-title">${item.title}</h3>
+                  <span class="veg-indicator ${item.veg ? '' : 'nonveg'}"></span>
+                </div>
+                <div class="food-meta">
+                  <span class="food-rating"><i class="fas fa-star"></i> ${item.rating}</span>
+                  <span><i class="far fa-clock"></i> ${item.deliveryTime} mins</span>
+                </div>
+                <div class="food-price-row">
+                  <div class="price-container">
+                    <span class="actual-price">${FoodExpress.formatPrice(dPrice)}</span>
+                    ${item.discount > 0 ? `<span class="original-price">${FoodExpress.formatPrice(item.price)}</span>` : ''}
+                  </div>
+                  <button class="btn btn-primary" style="padding: 8px 16px; border-radius: 20px; font-size: 13px;" onclick="event.stopPropagation(); FoodExpressMenu.addToCart(${item.id})">
+                    <i class="fas fa-plus"></i> Add
+                  </button>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      // 2. Animate counter values
+      const statsSection = document.getElementById('stats-counter-row');
+      const counters = statsSection.querySelectorAll('[data-target]');
+      let animated = false;
+
+      const animateCounters = () => {
+        counters.forEach(counter => {
+          const target = +counter.getAttribute('data-target');
+          let count = 0;
+          const speed = target / 100;
+          const update = () => {
+            count += speed;
+            if (count < target) {
+              counter.textContent = Math.floor(count).toLocaleString('en-IN') + '+';
+              setTimeout(update, 15);
+            } else {
+              counter.textContent = target.toLocaleString('en-IN') + '+';
+            }
+          };
+          update();
+        });
+      };
+
+      const handleScroll = () => {
+        if (!animated && statsSection) {
+          const rect = statsSection.getBoundingClientRect();
+          if (rect.top < window.innerHeight * 0.9) {
+            animateCounters();
+            animated = true;
+          }
+        }
+      };
+      
+      window.addEventListener('scroll', handleScroll);
+      handleScroll(); // initial trigger check
+
+      // Update Nav profile status based on local login
+      const user = FoodExpress.getState('USER');
+      const profileBtn = document.getElementById('nav-profile-btn');
+      if (user && profileBtn) {
+        profileBtn.href = 'profile.html';
+        profileBtn.innerHTML = `<i class="far fa-user"></i> Profile`;
+      }
+    });
+  </script>
+</body>
+</html>

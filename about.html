@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - FoodExpress</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <script src="assets/js/theme.js"></script>
+</head>
+<body>
+
+  <!-- Header Navbar -->
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <i class="fas fa-rocket"></i> Food<span>Express</span>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="offers.html">Offers</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn btn-icon" title="Toggle Dark/Light Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+
+        <a href="wishlist.html" class="btn-icon nav-badge-btn" title="My Wishlist">
+          <i class="far fa-heart"></i>
+          <span class="badge wishlist-count-badge">0</span>
+        </a>
+
+        <a href="cart.html" class="btn-icon nav-badge-btn" title="My Basket">
+          <i class="fas fa-shopping-basket"></i>
+          <span class="badge cart-count-badge">0</span>
+        </a>
+
+        <a href="login.html" class="btn btn-secondary" style="padding: 8px 20px; font-size: 14px; border-radius: 20px;" id="nav-profile-btn">
+          <i class="far fa-user"></i> Login
+        </a>
+
+        <button class="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <h1>About FoodExpress</h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right" style="font-size: 10px;"></i>
+        <span>About</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- History & Details -->
+  <section class="section-padding" style="background: var(--bg-color);">
+    <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center;" class="cart-page-grid">
+      <div class="reveal active">
+        <span style="color: var(--primary); font-weight: 700; font-size: 13px; text-transform: uppercase;">OUR JOURNEY</span>
+        <h2 style="font-size: 36px; font-weight: 800; margin-top: 8px; margin-bottom: 20px; line-height: 1.3;">We Deliver Food With Speed & Hygiene</h2>
+        <p style="color: var(--text-muted); margin-bottom: 20px;">FoodExpress started in 2026 with a simple mission: to bridge the gap between premium local cuisines and hungry foodies who seek fast delivery without compromising quality.</p>
+        <p style="color: var(--text-muted); margin-bottom: 24px;">Our smart routing technology ensures delivery executives pick up fresh dishes and navigate paths optimally, ensuring food arrives within 30 minutes in pristine condition.</p>
+        
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;" class="profile-grid">
+          <div class="glass-card" style="padding: 16px; border: none; background: var(--surface-color);">
+            <div style="font-size: 24px; color: var(--primary); margin-bottom: 6px;"><i class="fas fa-motorcycle"></i></div>
+            <h4 style="font-weight: 700; font-size: 15px;">Fast Deliveries</h4>
+            <p style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">Smart tracking matches riders within minutes.</p>
+          </div>
+          <div class="glass-card" style="padding: 16px; border: none; background: var(--surface-color);">
+            <div style="font-size: 24px; color: var(--primary); margin-bottom: 6px;"><i class="fas fa-hands-wash"></i></div>
+            <h4 style="font-weight: 700; font-size: 15px;">Sanitized Cooks</h4>
+            <p style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">Partner stores follow strict hygiene audits.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div style="display: flex; justify-content: center;" class="reveal active">
+        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=500&auto=format&fit=crop&q=80" alt="Cooking Chef" style="width: 100%; max-width: 450px; border-radius: 24px; box-shadow: var(--shadow-lg);">
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Values -->
+  <section class="section-padding" style="background: var(--surface-color); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 50px;">
+        <h2 style="font-size: 32px; font-weight: 800;">Our Core Philosophy</h2>
+        <p style="color: var(--text-muted);">The values that drive us daily</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;" class="footer-grid">
+        <div class="glass-card text-center" style="padding: 30px;">
+          <div style="width: 60px; height: 60px; border-radius: 50%; background: var(--primary-light); color: var(--primary); display: flex; align-items: center; justify-content: center; margin: 0 auto 20px auto; font-size: 24px;">
+            <i class="fas fa-heart"></i>
+          </div>
+          <h4 style="font-weight: 700; font-size: 18px; margin-bottom: 12px;">Customer Obsession</h4>
+          <p style="color: var(--text-muted); font-size: 14px;">We listen to foodies and partner with restaurants that provide top-tier deliciousness always.</p>
+        </div>
+
+        <div class="glass-card text-center" style="padding: 30px;">
+          <div style="width: 60px; height: 60px; border-radius: 50%; background: var(--secondary-light); color: var(--secondary); display: flex; align-items: center; justify-content: center; margin: 0 auto 20px auto; font-size: 24px;">
+            <i class="fas fa-leaf"></i>
+          </div>
+          <h4 style="font-weight: 700; font-size: 18px; margin-bottom: 12px;">Sustainability Focus</h4>
+          <p style="color: var(--text-muted); font-size: 14px;">We promote eco-friendly paper packaging bags and encourage riders to choose electric bikes.</p>
+        </div>
+
+        <div class="glass-card text-center" style="padding: 30px;">
+          <div style="width: 60px; height: 60px; border-radius: 50%; background: rgba(59, 130, 246, 0.1); color: #3b82f6; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px auto; font-size: 24px;">
+            <i class="fas fa-bolt"></i>
+          </div>
+          <h4 style="font-weight: 700; font-size: 18px; margin-bottom: 12px;">Pioneering Delivery</h4>
+          <p style="color: var(--text-muted); font-size: 14px;">Our proprietary dispatching algorithm automates order mapping, slashing delivery wait times.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Members Grid -->
+  <section class="section-padding" style="background: var(--bg-color);">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 50px;">
+        <h2 style="font-size: 32px; font-weight: 800;">Meet Our Founders</h2>
+        <p style="color: var(--text-muted);">The leadership steering our food operations</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;" class="footer-grid">
+        <!-- Leader 1 -->
+        <div class="glass-card text-center" style="padding: 24px;">
+          <div style="width: 140px; height: 140px; border-radius: 50%; overflow: hidden; margin: 0 auto 20px auto; border: 4px solid var(--surface-color); box-shadow: var(--shadow-sm);">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=200&auto=format&fit=crop&q=80" alt="CEO" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <h4 style="font-weight: 700; font-size: 18px;">David Shankar</h4>
+          <p style="color: var(--primary); font-size: 13px; font-weight: 600; margin-bottom: 8px;">Co-Founder & CEO</p>
+          <p style="color: var(--text-muted); font-size: 13px;">Former food tech architect with 10+ years in retail dispatch operations.</p>
+        </div>
+        
+        <!-- Leader 2 -->
+        <div class="glass-card text-center" style="padding: 24px;">
+          <div style="width: 140px; height: 140px; border-radius: 50%; overflow: hidden; margin: 0 auto 20px auto; border: 4px solid var(--surface-color); box-shadow: var(--shadow-sm);">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&auto=format&fit=crop&q=80" alt="CTO" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <h4 style="font-weight: 700; font-size: 18px;">Priya Menon</h4>
+          <p style="color: var(--primary); font-size: 13px; font-weight: 600; margin-bottom: 8px;">Chief Technology Officer</p>
+          <p style="color: var(--text-muted); font-size: 13px;">Expert in machine learning routing and scalable distributed backend nodes.</p>
+        </div>
+
+        <!-- Leader 3 -->
+        <div class="glass-card text-center" style="padding: 24px;">
+          <div style="width: 140px; height: 140px; border-radius: 50%; overflow: hidden; margin: 0 auto 20px auto; border: 4px solid var(--surface-color); box-shadow: var(--shadow-sm);">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=200&auto=format&fit=crop&q=80" alt="COO" style="width: 100%; height: 100%; object-fit: cover;">
+          </div>
+          <h4 style="font-weight: 700; font-size: 18px;">Mark Robinson</h4>
+          <p style="color: var(--primary); font-size: 13px; font-weight: 600; margin-bottom: 8px;">Operations Director</p>
+          <p style="color: var(--text-muted); font-size: 13px;">Handles chef relations, kitchen quality inspections, and licensing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="margin-bottom: 20px;">
+            <i class="fas fa-rocket"></i> Food<span>Express</span>
+          </a>
+          <p>Delivering hot and delicious meals straight from the chef's pan to your kitchen table. Clean. Hygienic. Incredibly fast.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="menu.html">Explore Menu</a></li>
+            <li><a href="offers.html">Food Offers</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Legal</h3>
+          <ul>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="faq.html">Refund Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Subscribe Newsletter</h3>
+          <p>Get promo codes, seasonal discounts, and food reviews directly in your inbox.</p>
+          <form class="footer-newsletter" onsubmit="event.preventDefault(); window.FoodExpress.showToast('Subscribed to Newsletter!'); this.reset();">
+            <input type="email" placeholder="Your Email Address" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 FoodExpress. All rights reserved. Made for pairing demo.</p>
+        <div class="footer-legal-links">
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="faq.html">Help Support</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/search.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Profile Nav state sync
+      const user = FoodExpress.getState('USER');
+      const profileBtn = document.getElementById('nav-profile-btn');
+      if (user && profileBtn) {
+        profileBtn.href = 'profile.html';
+        profileBtn.innerHTML = `<i class="far fa-user"></i> Profile`;
+      }
+    });
+  </script>
+</body>
+</html>

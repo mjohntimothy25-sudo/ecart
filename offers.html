@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deals & Offers - FoodExpress</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <script src="assets/js/theme.js"></script>
+</head>
+<body>
+
+  <!-- Header Navbar -->
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <i class="fas fa-rocket"></i> Food<span>Express</span>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="offers.html" class="active">Offers</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn btn-icon" title="Toggle Dark/Light Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+
+        <a href="wishlist.html" class="btn-icon nav-badge-btn" title="My Wishlist">
+          <i class="far fa-heart"></i>
+          <span class="badge wishlist-count-badge">0</span>
+        </a>
+
+        <a href="cart.html" class="btn-icon nav-badge-btn" title="My Basket">
+          <i class="fas fa-shopping-basket"></i>
+          <span class="badge cart-count-badge">0</span>
+        </a>
+
+        <a href="login.html" class="btn btn-secondary" style="padding: 8px 20px; font-size: 14px; border-radius: 20px;" id="nav-profile-btn">
+          <i class="far fa-user"></i> Login
+        </a>
+
+        <button class="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <h1>Active Coupon Offers</h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right" style="font-size: 10px;"></i>
+        <span>Offers</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Offers voucher grid -->
+  <section class="section-padding" style="background: var(--bg-color);">
+    <div class="container" style="max-width: 900px;">
+      
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;" class="cart-page-grid">
+        
+        <!-- Coupon 1 -->
+        <div class="glass-card" style="padding: 30px; display: flex; flex-direction: column; justify-content: space-between; border-left: 5px solid var(--primary);">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16px;">
+              <span style="background: var(--primary-light); color: var(--primary); font-weight: 700; font-size: 12px; padding: 4px 10px; border-radius: 12px;">FIRST USER</span>
+              <span style="font-size: 13px; color: var(--text-muted);"><i class="far fa-calendar-alt"></i> Exp: 31 Dec</span>
+            </div>
+            <h3 style="font-size: 22px; font-weight: 800; margin-bottom: 8px;">Flat 50% Off</h3>
+            <p style="color: var(--text-muted); font-size: 14px; margin-bottom: 20px;">Get 50% discount up to ₹150 on your very first order value. Valid only for new signups on orders above ₹200.</p>
+          </div>
+          
+          <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px dashed var(--border-color); padding-top: 16px;">
+            <span style="font-family: monospace; font-size: 18px; font-weight: 700; background: var(--bg-color); border: 1px dashed var(--border-color); padding: 6px 12px; border-radius: 6px;">WELCOME50</span>
+            <button class="btn btn-primary" style="padding: 6px 16px; font-size: 12px; border-radius: 20px;" onclick="copyPromoCode('WELCOME50', this)">Copy Code</button>
+          </div>
+        </div>
+
+        <!-- Coupon 2 -->
+        <div class="glass-card" style="padding: 30px; display: flex; flex-direction: column; justify-content: space-between; border-left: 5px solid var(--secondary);">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16px;">
+              <span style="background: var(--secondary-light); color: var(--secondary); font-weight: 700; font-size: 12px; padding: 4px 10px; border-radius: 12px;">FESTIVAL SPEED</span>
+              <span style="font-size: 13px; color: var(--text-muted);"><i class="far fa-calendar-alt"></i> Exp: 31 Aug</span>
+            </div>
+            <h3 style="font-size: 22px; font-weight: 800; margin-bottom: 8px;">Free Delivery Always</h3>
+            <p style="color: var(--text-muted); font-size: 14px; margin-bottom: 20px;">Wave off your delivery charges completely on any gourmet items. Valid on orders above ₹150.</p>
+          </div>
+          
+          <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px dashed var(--border-color); padding-top: 16px;">
+            <span style="font-family: monospace; font-size: 18px; font-weight: 700; background: var(--bg-color); border: 1px dashed var(--border-color); padding: 6px 12px; border-radius: 6px;">FREEFEST</span>
+            <button class="btn btn-primary" style="padding: 6px 16px; font-size: 12px; border-radius: 20px;" onclick="copyPromoCode('FREEFEST', this)">Copy Code</button>
+          </div>
+        </div>
+
+        <!-- Coupon 3 -->
+        <div class="glass-card" style="padding: 30px; display: flex; flex-direction: column; justify-content: space-between; border-left: 5px solid #3b82f6;">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16px;">
+              <span style="background: rgba(59, 130, 246, 0.1); color: #3b82f6; font-weight: 700; font-size: 12px; padding: 4px 10px; border-radius: 12px;">APP EXCLUSIVE</span>
+              <span style="font-size: 13px; color: var(--text-muted);"><i class="far fa-calendar-alt"></i> Exp: 30 Sep</span>
+            </div>
+            <h3 style="font-size: 22px; font-weight: 800; margin-bottom: 8px;">Flat 20% Off</h3>
+            <p style="color: var(--text-muted); font-size: 14px; margin-bottom: 20px;">Enjoy 20% off up to ₹200 on all gourmet restaurant cuisines. Valid on orders above ₹300.</p>
+          </div>
+          
+          <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px dashed var(--border-color); padding-top: 16px;">
+            <span style="font-family: monospace; font-size: 18px; font-weight: 700; background: var(--bg-color); border: 1px dashed var(--border-color); padding: 6px 12px; border-radius: 6px;">FOODEXPRESS</span>
+            <button class="btn btn-primary" style="padding: 6px 16px; font-size: 12px; border-radius: 20px;" onclick="copyPromoCode('FOODEXPRESS', this)">Copy Code</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="margin-bottom: 20px;">
+            <i class="fas fa-rocket"></i> Food<span>Express</span>
+          </a>
+          <p>Delivering hot and delicious meals straight from the chef's pan to your kitchen table. Clean. Hygienic. Incredibly fast.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="menu.html">Explore Menu</a></li>
+            <li><a href="offers.html">Food Offers</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Legal</h3>
+          <ul>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="faq.html">Refund Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Subscribe Newsletter</h3>
+          <p>Get promo codes, seasonal discounts, and food reviews directly in your inbox.</p>
+          <form class="footer-newsletter" onsubmit="event.preventDefault(); window.FoodExpress.showToast('Subscribed to Newsletter!'); this.reset();">
+            <input type="email" placeholder="Your Email Address" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 FoodExpress. All rights reserved. Made for pairing demo.</p>
+        <div class="footer-legal-links">
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="faq.html">Help Support</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/search.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Profile Nav state sync
+      const user = FoodExpress.getState('USER');
+      const profileBtn = document.getElementById('nav-profile-btn');
+      if (user && profileBtn) {
+        profileBtn.href = 'profile.html';
+        profileBtn.innerHTML = `<i class="far fa-user"></i> Profile`;
+      }
+    });
+
+    function copyPromoCode(code, btn) {
+      navigator.clipboard.writeText(code).then(() => {
+        FoodExpress.showToast(`Coupon code "${code}" copied!`);
+        const originalText = btn.textContent;
+        btn.textContent = 'Copied!';
+        btn.style.background = 'var(--secondary)';
+        btn.style.borderColor = 'var(--secondary)';
+        
+        setTimeout(() => {
+          btn.textContent = originalText;
+          btn.style.background = '';
+          btn.style.borderColor = '';
+        }, 1500);
+      }).catch(err => {
+        console.error('Failed to copy text', err);
+      });
+    }
+  </script>
+</body>
+</html>

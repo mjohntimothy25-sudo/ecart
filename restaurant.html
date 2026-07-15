@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Italy - Premium Italian Dining - FoodExpress</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <script src="assets/js/theme.js"></script>
+</head>
+<body>
+
+  <!-- Header Navbar -->
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <i class="fas fa-rocket"></i> Food<span>Express</span>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="offers.html">Offers</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Live Search Bar -->
+        <div class="search-container" style="position: relative;">
+          <form class="search-form" style="display: flex;">
+            <input type="text" class="search-input form-control" style="padding: 8px 16px 8px 36px; border-radius: 20px; font-size: 14px; width: 220px;" placeholder="Search foods...">
+            <i class="fas fa-search" style="position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--text-muted); font-size: 14px;"></i>
+          </form>
+          <div class="search-suggestions glass-card" style="width: 320px; right: 0;"></div>
+        </div>
+
+        <button class="theme-toggle-btn btn-icon" title="Toggle Dark/Light Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+
+        <a href="wishlist.html" class="btn-icon nav-badge-btn" title="My Wishlist">
+          <i class="far fa-heart"></i>
+          <span class="badge wishlist-count-badge">0</span>
+        </a>
+
+        <a href="cart.html" class="btn-icon nav-badge-btn" title="My Basket">
+          <i class="fas fa-shopping-basket"></i>
+          <span class="badge cart-count-badge">0</span>
+        </a>
+
+        <a href="login.html" class="btn btn-secondary" style="padding: 8px 20px; font-size: 14px; border-radius: 20px;" id="nav-profile-btn">
+          <i class="far fa-user"></i> Login
+        </a>
+
+        <button class="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Restaurant Banner Hero -->
+  <section class="restaurant-banner-section" style="padding: 120px 0 40px 0; background: linear-gradient(180deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.85) 100%), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&auto=format&fit=crop&q=80') center/cover no-repeat; color: white;">
+    <div class="container" style="display: flex; align-items: flex-end; min-height: 250px;">
+      <div style="display: flex; gap: 24px; align-items: center; width: 100%;" class="restaurant-header-content">
+        <div style="width: 110px; height: 110px; border-radius: 16px; overflow: hidden; border: 4px solid rgba(255,255,255,0.2); box-shadow: var(--shadow-lg); flex-shrink: 0; background: white; display: flex; align-items: center; justify-content: center;">
+          <i class="fas fa-utensils" style="font-size: 40px; color: var(--primary);"></i>
+        </div>
+        <div style="flex: 1;">
+          <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+            <h1 style="font-size: 36px; font-weight: 800; text-shadow: 0 2px 4px rgba(0,0,0,0.5);">Little Italy</h1>
+            <span style="background: var(--secondary); color: white; padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: 700;">OPEN NOW</span>
+          </div>
+          <p style="opacity: 0.9; margin-bottom: 12px; font-size: 15px;">Pizza, Italian, Pastas, Salads, Gourmet Desserts</p>
+          <div style="display: flex; gap: 24px; font-size: 14px; flex-wrap: wrap;">
+            <span><i class="fas fa-star" style="color: var(--star);"></i> <strong>4.7</strong> (500+ ratings)</span>
+            <span><i class="far fa-clock"></i> <strong>25 - 30</strong> Mins delivery</span>
+            <span><i class="fas fa-coins"></i> <strong>₹400</strong> for two</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Content Section -->
+  <section class="section-padding" style="background: var(--bg-color);">
+    <div class="container" style="display: grid; grid-template-columns: 1fr 340px; gap: 40px;" class="cart-page-grid">
+      
+      <!-- Menu items tab section -->
+      <div>
+        <div style="display: flex; border-bottom: 1px solid var(--border-color); margin-bottom: 30px; gap: 24px; overflow-x: auto; padding-bottom: 8px;">
+          <button class="btn btn-secondary active" style="border-radius: 20px; padding: 8px 20px; font-size: 13px;" onclick="switchRestaurantTab('all', this)">All Items</button>
+          <button class="btn btn-secondary" style="border-radius: 20px; padding: 8px 20px; font-size: 13px;" onclick="switchRestaurantTab('Pizza', this)">Pizzas</button>
+          <button class="btn btn-secondary" style="border-radius: 20px; padding: 8px 20px; font-size: 13px;" onclick="switchRestaurantTab('Italian', this)">Pastas</button>
+          <button class="btn btn-secondary" style="border-radius: 20px; padding: 8px 20px; font-size: 13px;" onclick="switchRestaurantTab('Desserts', this)">Desserts</button>
+        </div>
+
+        <div class="food-grid" id="restaurant-menu-grid">
+          <!-- Filled dynamically by script block -->
+        </div>
+      </div>
+
+      <!-- Right column details (Location, Hours, Review score) -->
+      <div>
+        <!-- Opening Hours -->
+        <div class="glass-card" style="padding: 24px; margin-bottom: 24px;">
+          <h3 style="font-size: 18px; font-weight: 700; border-bottom: 1px solid var(--border-color); padding-bottom: 12px; margin-bottom: 16px;">
+            <i class="far fa-clock" style="color: var(--primary);"></i> Opening Hours
+          </h3>
+          <table style="width: 100%; font-size: 14px; border-collapse: collapse;">
+            <tr style="border-bottom: 1px solid var(--border-color);">
+              <td style="padding: 8px 0; color: var(--text-muted);">Monday - Friday</td>
+              <td style="padding: 8px 0; text-align: right; font-weight: 600;">11:00 AM - 11:00 PM</td>
+            </tr>
+            <tr>
+              <td style="padding: 8px 0; color: var(--text-muted);">Saturday - Sunday</td>
+              <td style="padding: 8px 0; text-align: right; font-weight: 600; color: var(--secondary);">10:00 AM - 11:30 PM</td>
+            </tr>
+          </table>
+        </div>
+
+        <!-- Address Location & Map -->
+        <div class="glass-card" style="padding: 24px; margin-bottom: 24px;">
+          <h3 style="font-size: 18px; font-weight: 700; border-bottom: 1px solid var(--border-color); padding-bottom: 12px; margin-bottom: 16px;">
+            <i class="fas fa-map-marker-alt" style="color: var(--primary);"></i> Location
+          </h3>
+          <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 16px;">
+            Shop 12, Floor 1, Forum Galleria, Brigade Road, Bangalore - 560025
+          </p>
+          <!-- Google Map Place holder styled drawing -->
+          <div style="height: 180px; width: 100%; border-radius: 12px; overflow: hidden; position: relative; border: 1px solid var(--border-color);">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m12!1m3!1d3887.927237937409!2d77.608383!3d12.971599!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDU4JzE3LjciTiA3N8KwMzYnMzAuMiJF!5e0!3m2!1sen!2sin!4v1600000000000!5m2!1sen!2sin" 
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+
+        <!-- Rating overview -->
+        <div class="glass-card" style="padding: 24px;">
+          <h3 style="font-size: 18px; font-weight: 700; border-bottom: 1px solid var(--border-color); padding-bottom: 12px; margin-bottom: 16px;">
+            Ratings & Reviews
+          </h3>
+          <div style="display: flex; align-items: center; gap: 16px;">
+            <div style="font-size: 44px; font-weight: 800; color: var(--primary);">4.7</div>
+            <div>
+              <div style="color: var(--star); font-size: 14px;">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              </div>
+              <span style="font-size: 12px; color: var(--text-muted);">520 Total Votes</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="margin-bottom: 20px;">
+            <i class="fas fa-rocket"></i> Food<span>Express</span>
+          </a>
+          <p>Delivering hot and delicious meals straight from the chef's pan to your kitchen table. Clean. Hygienic. Incredibly fast.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="menu.html">Explore Menu</a></li>
+            <li><a href="offers.html">Food Offers</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Legal</h3>
+          <ul>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="faq.html">Refund Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Subscribe Newsletter</h3>
+          <p>Get promo codes, seasonal discounts, and food reviews directly in your inbox.</p>
+          <form class="footer-newsletter" onsubmit="event.preventDefault(); window.FoodExpress.showToast('Subscribed to Newsletter!'); this.reset();">
+            <input type="email" placeholder="Your Email Address" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 FoodExpress. All rights reserved. Made for pairing demo.</p>
+        <div class="footer-legal-links">
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="faq.html">Help Support</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick View Modal placeholder -->
+  <div id="quick-view-modal" class="modal-overlay">
+    <div class="modal-container" style="max-width: 800px;">
+      <button class="modal-close-btn"><i class="fas fa-times"></i></button>
+      <div id="quick-view-modal-content"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/menu.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/wishlist.js"></script>
+  <script src="assets/js/search.js"></script>
+
+  <script>
+    let activeCat = 'all';
+
+    function renderRestaurantMenu() {
+      const grid = document.getElementById('restaurant-menu-grid');
+      if (!grid || !window.FoodExpressMenu || !Array.isArray(window.FoodExpressMenu.items)) return;
+
+      let items = window.FoodExpressMenu.items.filter(i => i.restaurant === 'Little Italy');
+
+      if (activeCat !== 'all') {
+        items = items.filter(i => i.category === activeCat);
+      }
+
+      grid.innerHTML = items.map(item => {
+        const discountedPrice = item.price * (1 - item.discount / 100);
+        const wishlist = FoodExpress.getState('WISHLIST') || [];
+        const isWishlisted = wishlist.some(i => i.id === item.id);
+        
+        return `
+          <div class="food-card glass-card reveal active" data-id="${item.id}">
+            ${item.discount > 0 ? `<div class="food-badge badge-discount">-${item.discount}%</div>` : ''}
+            <button class="food-wishlist-btn ${isWishlisted ? 'active' : ''}" onclick="event.stopPropagation(); FoodExpressMenu.toggleWishlist(${item.id}, this)">
+              <i class="${isWishlisted ? 'fas' : 'far'} fa-heart"></i>
+            </button>
+            <div class="food-image-container" onclick="FoodExpressMenu.openQuickView(${item.id})">
+              <img src="${item.image}" alt="${item.title}">
+            </div>
+            <div class="food-info">
+              <div class="food-restaurant">${item.restaurant}</div>
+              <div class="food-title-row">
+                <h3 class="food-title">${item.title}</h3>
+                <span class="veg-indicator ${item.veg ? '' : 'nonveg'}"></span>
+              </div>
+              <div class="food-meta">
+                <span class="food-rating"><i class="fas fa-star"></i> ${item.rating}</span>
+                <span><i class="far fa-clock"></i> ${item.deliveryTime} mins</span>
+              </div>
+              <div class="food-price-row">
+                <div class="price-container">
+                  <span class="actual-price">${FoodExpress.formatPrice(discountedPrice)}</span>
+                  ${item.discount > 0 ? `<span class="original-price">${FoodExpress.formatPrice(item.price)}</span>` : ''}
+                </div>
+                <button class="btn btn-primary" style="padding: 8px 16px; border-radius: 20px; font-size: 13px;" onclick="event.stopPropagation(); FoodExpressMenu.addToCart(${item.id})">
+                  <i class="fas fa-plus"></i> Add
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function switchRestaurantTab(cat, btn) {
+      document.querySelectorAll('.restaurant-banner-section + section button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeCat = cat;
+      renderRestaurantMenu();
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderRestaurantMenu();
+
+      // Profile nav button sync
+      const user = FoodExpress.getState('USER');
+      const profileBtn = document.getElementById('nav-profile-btn');
+      if (user && profileBtn) {
+        profileBtn.href = 'profile.html';
+        profileBtn.innerHTML = `<i class="far fa-user"></i> Profile`;
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up - FoodExpress</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <script src="assets/js/theme.js"></script>
+</head>
+<body>
+
+  <!-- Header Navbar -->
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">
+        <i class="fas fa-rocket"></i> Food<span>Express</span>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="offers.html">Offers</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn btn-icon" title="Toggle Dark/Light Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+
+        <a href="wishlist.html" class="btn-icon nav-badge-btn" title="My Wishlist">
+          <i class="far fa-heart"></i>
+          <span class="badge wishlist-count-badge">0</span>
+        </a>
+
+        <a href="cart.html" class="btn-icon nav-badge-btn" title="My Basket">
+          <i class="fas fa-shopping-basket"></i>
+          <span class="badge cart-count-badge">0</span>
+        </a>
+
+        <a href="login.html" class="btn btn-secondary" style="padding: 8px 20px; font-size: 14px; border-radius: 20px;" id="nav-profile-btn">
+          <i class="far fa-user"></i> Login
+        </a>
+
+        <button class="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Signup Form Wrapper Section -->
+  <section class="section-padding" style="background: var(--bg-color); padding-top: 140px; display: flex; align-items: center; justify-content: center; min-height: calc(100vh - 100px);">
+    <div class="container" style="max-width: 450px;">
+      
+      <div class="glass-card" style="padding: 40px 30px;">
+        <div style="text-align: center; margin-bottom: 24px;">
+          <h2 style="font-size: 28px; font-weight: 800;">Create Account</h2>
+          <p style="color: var(--text-muted); font-size: 14px; margin-top: 6px;">Sign up today and get 50% off on your first order!</p>
+        </div>
+
+        <form id="signup-form">
+          <div class="form-group">
+            <label for="signup-name">Full Name</label>
+            <input type="text" id="signup-name" class="form-control" placeholder="John Doe" required>
+            <div class="invalid-feedback">Please enter your full name.</div>
+          </div>
+
+          <div class="form-group">
+            <label for="signup-email">Email Address</label>
+            <input type="email" id="signup-email" class="form-control" placeholder="name@domain.com" required>
+            <div class="invalid-feedback">Please enter a valid email address.</div>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 12px;">
+            <label for="signup-password">Password</label>
+            <input type="password" id="signup-password" class="form-control" placeholder="Choose a strong password" required>
+            <div class="invalid-feedback">Password must be at least 6 characters long.</div>
+            
+            <!-- Pass Strength indicator visual -->
+            <div style="margin-top: 10px;">
+              <div style="height: 4px; background: var(--border-color); border-radius: 2px; overflow: hidden; width: 100%;">
+                <div id="password-strength-bar" style="width: 0%; height: 100%; transition: var(--transition);"></div>
+              </div>
+              <span id="password-strength-text" style="font-size: 11px; font-weight: 700; display: block; margin-top: 4px;"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="signup-confirm-password">Confirm Password</label>
+            <input type="password" id="signup-confirm-password" class="form-control" placeholder="Confirm your password" required>
+            <div class="invalid-feedback">Passwords do not match.</div>
+          </div>
+
+          <div class="form-group" style="display: flex; align-items: flex-start; gap: 8px; margin-bottom: 24px;">
+            <input type="checkbox" id="signup-terms" style="accent-color: var(--primary); cursor: pointer; margin-top: 4px;" required>
+            <label for="signup-terms" style="margin-bottom: 0; font-size: 13px; color: var(--text-muted); cursor: pointer;">
+              I agree to the <a href="terms.html" style="color: var(--primary); text-decoration: none; font-weight: 500;">Terms of Service</a> & <a href="privacy.html" style="color: var(--primary); text-decoration: none; font-weight: 500;">Privacy Policy</a>
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; border-radius: 30px; padding: 14px 0; font-size: 16px; margin-bottom: 24px;">
+            Sign Up
+          </button>
+        </form>
+
+        <p style="text-align: center; font-size: 14px; color: var(--text-muted);">
+          Already have an account? <a href="login.html" style="color: var(--primary); text-decoration: none; font-weight: 600;">Log In</a>
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="margin-bottom: 20px;">
+            <i class="fas fa-rocket"></i> Food<span>Express</span>
+          </a>
+          <p>Delivering hot and delicious meals straight from the chef's pan to your kitchen table. Clean. Hygienic. Incredibly fast.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="menu.html">Explore Menu</a></li>
+            <li><a href="offers.html">Food Offers</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Legal</h3>
+          <ul>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="faq.html">Refund Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Subscribe Newsletter</h3>
+          <p>Get promo codes, seasonal discounts, and food reviews directly in your inbox.</p>
+          <form class="footer-newsletter" onsubmit="event.preventDefault(); window.FoodExpress.showToast('Subscribed to Newsletter!'); this.reset();">
+            <input type="email" placeholder="Your Email Address" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 FoodExpress. All rights reserved. Made for pairing demo.</p>
+        <div class="footer-legal-links">
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="faq.html">Help Support</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/signup.js"></script>
+  <script src="assets/js/search.js"></script>
+</body>
+</html>
